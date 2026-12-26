@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<!--
+  Zásady ochrany osobních údajů aplikace RadioMap Contact.
+  Zveřejňuje se přes GitHub Pages (repozitář privacy-policy-radiomap-contact,
+  adresa https://martasecek-dotcom.github.io/privacy-policy-radiomap-contact/). Při změně aplikace, která mění
+  zpracování údajů, aktualizuj i tento text a datum účinnosti.
+-->
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RadioMap Contact – Zásady ochrany osobních údajů / Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         max-width: 780px; margin: 0 auto; padding: 24px 16px 64px;
+         line-height: 1.55; color: #1b1b1f; background: #fdfbff; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .meta { color: #555; margin-top: 0; }
+  nav a { margin-right: 1rem; }
+  hr { margin: 3rem 0; border: none; border-top: 1px solid #ccc; }
+  code { background: #eee; padding: 0 4px; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<nav><a href="#cs">Česky</a><a href="#en">English</a></nav>
+
+<!-- ===================== ČESKY ===================== -->
+<section id="cs" lang="cs">
+<h1>RadioMap Contact – Zásady ochrany osobních údajů</h1>
+<p class="meta">Účinné od: 26. 12. 2026</p>
+
+<h2>1. Kdo údaje zpracovává</h2>
+<p>Aplikaci RadioMap Contact (Android, ID <code>cz.palla.radiomap</code>) vyvíjí a provozuje
+Martin Palla, podnikající fyzická osoba, IČO 30260957, Sadová 1520, 769 01 Holešov, Česká republika, e-mail <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>. Tento správce odpovídá za zpracování
+údajů popsané níže.</p>
+
+<h2>2. Jaké údaje aplikace zpracovává</h2>
+<p><strong>Účet.</strong> Aplikace se po spuštění sama přihlásí anonymně (službou Firebase
+Authentication), aby mohla bezpečně číst sdílená data. Anonymní účet má jen náhodný identifikátor.
+Pokud se přihlásíte účtem Google, služba Firebase Authentication uloží identifikátor účtu,
+e-mailovou adresu a jméno z účtu Google. E-mail ani jméno se ostatním uživatelům nezobrazují.</p>
+<p><strong>Záznamy v telefonu.</strong> Vaše stanice, převáděče, majáky, provozy (kmitočty, výkon,
+antény, rozvrhy), nastavení aplikace a stažená výšková data se ukládají jen v soukromé složce
+aplikace v telefonu. Testovací záznamy se nikdy neodesílají.</p>
+<p><strong>Sdílené záznamy.</strong> V ostrém režimu a s účtem Google se vaše záznamy odesílají do
+databáze Cloud Firestore, kde je vidí ostatní uživatelé aplikace. Sdílí se: název nebo značka,
+druh záznamu, poloha zkrácená na 6místný QTH lokátor (oblast cca 6 × 4,6 km) nebo střed
+náhodně posunutého kruhu 10 km, u vlastní stanice volitelně 8místný lokátor (oblast cca
+600 × 460 m, vidí jen uživatelé s účtem Google), výška antény, údaje o provozu a text o aktivaci
+převáděče. <strong>Přesná poloha se na server nikdy neodesílá.</strong> Aplikace nepoužívá polohu
+telefonu (GPS) – polohu záznamu zadáváte sami.</p>
+<p><strong>Schválení, nahlášení a žádosti.</strong> Když schválíte nebo nahlásíte cizí záznam,
+uloží se identifikátor vašeho účtu, verze záznamu, důvod a váš popis. Autor záznamu vidí důvod
+a popis nahlášení, nikoli to, kdo nahlásil. Žádost o přezkoumání obsahuje váš text a vidí ji jen
+správce. Pro ochranu proti zneužití se ukládají denní počítadla (počet odeslaných záznamů,
+schválení a nahlášení) a počet neoprávněných nahlášení.</p>
+<p><strong>Technické údaje služeb třetích stran.</strong> Při načítání mapy, výškových dat a při
+komunikaci se serverem se poskytovatelům těchto služeb předává IP adresa a běžné technické údaje
+požadavku (viz bod 4).</p>
+<p>Aplikace neobsahuje reklamu, nesleduje vaše chování pro reklamní účely a neobsahuje
+analytické nástroje (Google Analytics ani podobné).</p>
+
+<h2>3. Proč údaje zpracováváme</h2>
+<ul>
+  <li>poskytování funkcí aplikace, které jste si zvolili – sdílení záznamů, schvalování
+      a nahlašování (plnění smlouvy / vaše žádost),</li>
+  <li>bezpečnost a ochrana proti zneužití – přihlášení, denní limity, moderace
+      (oprávněný zájem),</li>
+  <li>vyřizování žádostí o přezkoumání a vašich dotazů.</li>
+</ul>
+
+<h2>4. Komu se údaje předávají</h2>
+<ul>
+  <li><strong>Google (Firebase Authentication, Cloud Firestore)</strong> – přihlášení a uložení
+      sdílených dat. Google zpracovává údaje jako zpracovatel podle svých podmínek; údaje mohou být
+      zpracovány i mimo EU na základě standardních smluvních doložek.</li>
+  <li><strong>OpenFreeMap</strong> – podkladová mapa (IP adresa a požadované dlaždice mapy).</li>
+  <li><strong>Amazon Web Services</strong> – stažení výškových dat Copernicus DEM (IP adresa
+      a požadovaná oblast).</li>
+</ul>
+<p>Údaje neprodáváme a nepředáváme nikomu dalšímu, pokud to nevyžaduje zákon.</p>
+
+<h2>5. Jak dlouho údaje uchováváme</h2>
+<ul>
+  <li>sdílené záznamy – dokud je nesmažete nebo nesmažete účet; smazaný záznam ostatní přestanou
+      vidět hned a ze serveru se trvale odstraní nejpozději do 90 dní,</li>
+  <li>účet – do jeho smazání,</li>
+  <li>schválení a nahlášení – po dobu existence záznamu, ke kterému patří; po smazání účtu
+      zůstávají jen s identifikátorem, který už nejde spojit s žádnou osobou,</li>
+  <li>denní počítadla – jen technické údaje bez osobních údajů.</li>
+</ul>
+
+<h2>6. Smazání účtu a údajů</h2>
+<p>Účet smažete přímo v aplikaci: <em>Nastavení → Účet → Smazat účet</em>. Tím se smaže účet
+a všechny vaše sdílené záznamy (viz bod 5). Záznamy v telefonu smažete v aplikaci nebo
+odinstalováním aplikace. Pokud k aplikaci už nemáte přístup, napište na <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>
+z adresy svého účtu Google a účet i údaje smažeme do 30 dnů.</p>
+
+<h2>7. Vaše práva</h2>
+<p>Máte právo na přístup ke svým údajům, jejich opravu, výmaz, omezení zpracování, přenositelnost
+a právo vznést námitku. Obraťte se na <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>. Máte také právo podat stížnost
+u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
+
+<h2>8. Děti</h2>
+<p>Aplikace není určena dětem mladším 15 let.</p>
+
+<h2>9. Změny</h2>
+<p>Tyto zásady můžeme upravit. Novou verzi zveřejníme na této stránce s novým datem účinnosti.</p>
+</section>
+
+<hr>
+
+<!-- ===================== ENGLISH ===================== -->
+<section id="en" lang="en">
+<h1>RadioMap Contact – Privacy Policy</h1>
+<p class="meta">Effective from: 26 December 2026</p>
+
+<h2>1. Controller</h2>
+<p>The RadioMap Contact app (Android, ID <code>cz.palla.radiomap</code>) is developed and operated by
+Martin Palla, sole trader, company ID (IČO) 30260957, Sadová 1520, 769 01 Holešov, Czech Republic, e-mail <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>.</p>
+
+<h2>2. Data the app processes</h2>
+<p><strong>Account.</strong> On start the app signs in anonymously (Firebase Authentication) so that it
+can read shared data securely. An anonymous account has only a random identifier. If you sign in with a
+Google account, Firebase Authentication stores the account identifier, e-mail address and name from your
+Google account. Your e-mail and name are never shown to other users.</p>
+<p><strong>Records on your phone.</strong> Your stations, repeaters, beacons, operations (frequencies,
+power, antennas, schedules), app settings and downloaded elevation data are stored only in the app's
+private folder on your phone. Test records are never uploaded.</p>
+<p><strong>Shared records.</strong> In live mode and with a Google account your records are uploaded to
+the Cloud Firestore database, where other users of the app can see them. Shared are: name or call sign,
+record type, location reduced to a 6-character QTH locator (area of about 6 × 4.6 km) or the centre of a
+randomly shifted 10 km circle, optionally an 8-character locator for your own station (about
+600 × 460 m, visible only to users with a Google account), antenna height, operation details and the
+repeater access text. <strong>Your exact location is never uploaded.</strong> The app does not use the
+phone's location (GPS) – you enter the location of each record yourself.</p>
+<p><strong>Approvals, reports and requests.</strong> When you approve or report another user's record,
+your account identifier, the record version, the reason and your note are stored. The author sees the
+reason and note, not who reported. A review request contains your text and is visible only to the
+administrator. To prevent abuse, daily counters (records sent, approvals, reports) and the number of
+unjustified reports are stored.</p>
+<p><strong>Technical data of third-party services.</strong> When loading the map, elevation data and
+when communicating with the server, your IP address and usual technical request data are passed to the
+providers of these services (see section 4).</p>
+<p>The app contains no ads, does not track you for advertising and contains no analytics tools
+(no Google Analytics or similar).</p>
+
+<h2>3. Purposes</h2>
+<ul>
+  <li>providing the features you choose – sharing, approving and reporting records (contract / your request),</li>
+  <li>security and abuse prevention – sign-in, daily limits, moderation (legitimate interest),</li>
+  <li>handling review requests and your enquiries.</li>
+</ul>
+
+<h2>4. Recipients</h2>
+<ul>
+  <li><strong>Google (Firebase Authentication, Cloud Firestore)</strong> – sign-in and storage of shared
+      data, as a processor under its terms; data may be processed outside the EU under standard
+      contractual clauses.</li>
+  <li><strong>OpenFreeMap</strong> – base map (IP address and requested map tiles).</li>
+  <li><strong>Amazon Web Services</strong> – download of Copernicus DEM elevation data (IP address and
+      requested area).</li>
+</ul>
+<p>We do not sell your data or share it with anyone else unless required by law.</p>
+
+<h2>5. Retention</h2>
+<ul>
+  <li>shared records – until you delete them or your account; other users stop seeing a deleted record
+      immediately and it is permanently removed from the server within 90 days,</li>
+  <li>account – until it is deleted,</li>
+  <li>approvals and reports – as long as the related record exists; after account deletion they remain
+      only with an identifier that can no longer be linked to any person,</li>
+  <li>daily counters – technical data without personal data.</li>
+</ul>
+
+<h2>6. Deleting your account and data</h2>
+<p>Delete your account in the app: <em>Settings → Account → Delete account</em>. This deletes the
+account and all your shared records (see section 5). Records on your phone are deleted in the app or by
+uninstalling it. If you no longer have access to the app, write to <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a> from the address of
+your Google account and we will delete your account and data within 30 days.</p>
+
+<h2>7. Your rights</h2>
+<p>You have the right of access, rectification, erasure, restriction, portability and objection.
+Contact <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>. You may also lodge a complaint with a supervisory authority (in the Czech
+Republic: <a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
+
+<h2>8. Children</h2>
+<p>The app is not intended for children under 15.</p>
+
+<h2>9. Changes</h2>
+<p>We may update this policy. The new version will be published on this page with a new effective date.</p>
+</section>
+
+</body>
+</html>
