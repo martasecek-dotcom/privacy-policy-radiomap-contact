@@ -49,7 +49,7 @@ databáze Cloud Firestore, kde je vidí ostatní uživatelé aplikace. Sdílí s
 druh záznamu, poloha zkrácená na 6místný QTH lokátor (oblast cca 6 × 4,6 km) nebo střed
 náhodně posunutého kruhu 10 km, u vlastní stanice volitelně 8místný lokátor (oblast cca
 600 × 460 m, vidí jen uživatelé s účtem Google), výška antény, údaje o provozu a text o aktivaci
-převáděče. <strong>Přesná poloha se na server nikdy neodesílá.</strong> Aplikace nepoužívá polohu
+převáděče. Podle definice Google Play je 8místný lokátor <em>přesnou polohou</em> (oblast menší než 3 km²), 6místný lokátor a kruh <em>přibližnou polohou</em>. <strong>Poloha zadaná přesněji než na 8 znaků (např. 10místný lokátor) se na server nikdy neodesílá.</strong> Aplikace nepoužívá polohu
 telefonu (GPS) – polohu záznamu zadáváte sami.</p>
 <p><strong>Schválení, nahlášení a žádosti.</strong> Když schválíte nebo nahlásíte cizí záznam,
 uloží se identifikátor vašeho účtu, verze záznamu, důvod a váš popis. Autor záznamu vidí důvod
@@ -135,7 +135,7 @@ the Cloud Firestore database, where other users of the app can see them. Shared 
 record type, location reduced to a 6-character QTH locator (area of about 6 × 4.6 km) or the centre of a
 randomly shifted 10 km circle, optionally an 8-character locator for your own station (about
 600 × 460 m, visible only to users with a Google account), antenna height, operation details and the
-repeater access text. <strong>Your exact location is never uploaded.</strong> The app does not use the
+repeater access text. Under the Google Play definition, an 8-character locator is <em>precise location</em> (an area smaller than 3 km²); a 6-character locator and the circle are <em>approximate location</em>. <strong>A location entered more precisely than 8 characters (e.g. a 10-character locator) is never uploaded.</strong> The app does not use the
 phone's location (GPS) – you enter the location of each record yourself.</p>
 <p><strong>Approvals, reports and requests.</strong> When you approve or report another user's record,
 your account identifier, the record version, the reason and your note are stored. The author sees the
